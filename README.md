@@ -4,10 +4,12 @@ lindera-sqlite is a C ABI library which exposes a [FTS5](https://www.sqlite.org/
 
 When used as a custom FTS5 tokenizer this enables application to support Chinese, Japanese and Korean in full-text search.
 
+LLVM-18.1.8-win64.exe
+
 ## Build extension
 
 ```sh
-% cargo build --features=embed-cjk
+% cargo build --release --features=embed-ko-dic
 ```
 
 ## Set enviromment variable for Lindera configuration
